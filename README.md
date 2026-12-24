@@ -462,3 +462,7 @@ anywhere without licences.
 - J. Mariens, A. Elham and M. J. L. van Tooren, "Quasi-three-dimensional aerodynamic solver for multidisciplinary design optimization of lifting surfaces", *Journal of Aircraft* 51(2), 2014. Q3D.
 - J. R. R. A. Martins and A. B. Lambe, "Multidisciplinary design optimization: a survey of architectures", *AIAA Journal* 51(9), 2013. IDF and MDF.
 - D. Kraft, "A software package for sequential quadratic programming", DFVLR-FB 88-28, 1988. SLSQP.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).
