@@ -60,7 +60,8 @@ The kink sits at 37 % of the semi-span, and the trailing edge inboard of it is u
 Three disciplines depend on one another, which is what makes the problem multidisciplinary:
 
 ```mermaid
-flowchart LR
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
+flowchart TB
     G["Wing geometry<br/>planform, airfoils, twist"]
     A["Aerodynamics<br/>lift distribution and drag in cruise"]
     S["Structures<br/>wing box sized for a 2.5 g pull-up"]
@@ -242,6 +243,7 @@ of fuel of each other, at the same planform:
 The coupling between the disciplines can be closed in two ways:
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart TB
     subgraph IDF["IDF: the optimiser closes the loop"]
         direction LR
@@ -256,7 +258,10 @@ flowchart TB
         D2["Aerodynamics, structures, performance<br/>repeated until consistent"]
         O2 --> D2
         D2 -- "fuel, constraints" --> O2
+        D2 ~~~ pad["...................."]:::pad
     end
+    IDF ~~~ MDF
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 <!-- results:architectures:start -->
